@@ -1,8 +1,18 @@
+> [!CAUTION]
+> ## :no_entry: DEPRECATED since vidgear v0.3.9
+>
+> **This repository is no longer maintained.** Starting with [vidgear](https://github.com/abhiTronix/vidgear) `v0.3.9`, WebGear & WebGear_RTC default themes are **bundled inside the vidgear package itself** _([abhiTronix/vidgear#480](https://github.com/abhiTronix/vidgear/issues/480))_, and are no longer downloaded from here.
+>
+> * :package: **New home:** themes now live at [`vidgear/gears/asyncio/webdata`](https://github.com/abhiTronix/vidgear/tree/master/vidgear/gears/asyncio/webdata), and their Playwright tests at [`tests/frontend`](https://github.com/abhiTronix/vidgear/tree/master/tests/frontend). Send theme issues & pull requests to the [vidgear](https://github.com/abhiTronix/vidgear) repository.
+> * :airplane: **Fully offline:** vidgear `v0.3.9+` copies bundled theme files locally on first run, so no internet access is needed, and themes always match the installed vidgear version.
+> * :arrows_counterclockwise: **Upgrading:** run `pip install -U "vidgear[asyncio]"`. Existing `~/.vidgear` files are kept as-is, so pass `overwrite_default_files=True` once to refresh them with the bundled theme.
+> * :hourglass: **Older versions:** vidgear `<= v0.3.8` still downloads its theme files from this repository, so it is kept online, frozen at Default Theme `v0.2.0`.
+
 # Vidgear Vitals :rotating_light:
 
 [![Playwright Tests](https://github.com/abhiTronix/vidgear-vitals/actions/workflows/playwright.yml/badge.svg)](https://github.com/abhiTronix/vidgear-vitals/actions/workflows/playwright.yml)
 
-This repository maintains updates for additional vital frontend data-files for [vidgear](https://github.com/abhiTronix/vidgear) APIs. These files are auto-downloaded by WebGear & WebGear_RTC APIs on first run _(or when `overwrite_default_files=True`)_.
+This repository maintains updates for additional vital frontend data-files for [vidgear](https://github.com/abhiTronix/vidgear) APIs. These files were auto-downloaded by WebGear & WebGear_RTC APIs of vidgear `<= v0.3.8` on first run _(or when `overwrite_default_files=True`)_.
 
 &nbsp;
 
